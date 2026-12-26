@@ -1,0 +1,10 @@
+[package]
+name = "glidebar"
+version = "0.1.0"
+edition = "2021"
+description = "A frame-rate-independent motion engine for a Dynamic Island-style bar and dock"
+license = "MIT"
+keywords = ["animation", "spring", "dock", "windows", "ui"]
+categories = ["gui"]
+
+[dependencies]
